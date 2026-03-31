@@ -1,0 +1,9 @@
+{
+    "yandex_browser": "C:\\\\Users\\\\gleip\\\\AppData\\\\Local\\\\Yandex\\\\YandexBrowser\\\\Application\\\\browser.exe",
+    "notes_file": "заметки.txt",
+    "games_db_file": "games_db.json",
+    "weather_api_key": "",
+    "voice_rate": 180,
+    "voice_volume": 1.0,
+    "startup_minimized": false
+}
